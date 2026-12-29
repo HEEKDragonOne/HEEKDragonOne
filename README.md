@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://tothefor.com/">
+  <a href="https://tothefor.com/" target="_blank" rel="noopener noreferrer">
     <img src="./assets/website-portal.svg" width="100%" alt="ENTER SITE - 个人网站" />
   </a>
 </div>
