@@ -3,6 +3,9 @@
 </div>
 
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgresql,redis,vue,python,docker,git,linux&theme=dark&perline=11" alt="Tech Stack" />
+</div>
+<div align="center">
   <a href="https://tothefor.com/" target="_blank" rel="noopener noreferrer">
     <img src="./assets/website-portal.svg" width="100%" alt="ENTER SITE - 个人网站" />
   </a>
@@ -32,9 +35,6 @@
   <img src="https://gh-stats-xcards.fly.dev/stats/HEEKDragonOne?card=contribution-graph&theme=tokyonight&bg_color=0b0e1a&title_color=ffd166&text_color=c7d2fe&icon_color=ff9e64&border_color=2d2a4a&accent_color=ff6ac1" width="100%" alt="Contribution Graph" />
 </div>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgresql,redis,vue,python,docker,git,linux&theme=dark&perline=11" alt="Tech Stack" />
-</div>
 
 <img src="./assets/animated-divider.svg" width="100%" alt="" />
 <img src="./assets/press-start-footer.svg" width="100%" alt="" />
