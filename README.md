@@ -37,5 +37,4 @@
 </div>
 
 <img src="./assets/animated-divider.svg" width="100%" alt="" />
-
 <img src="./assets/press-start-footer.svg" width="100%" alt="" />
